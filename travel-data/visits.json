@@ -144,6 +144,24 @@
     "cover_photo_id": null
   },
   {
+    "adcode": "320300",
+    "city_name": "徐州",
+    "province_name": "江苏省",
+    "province_adcode": "320000",
+    "lng": 117.1848,
+    "lat": 34.2618,
+    "visit_date": "2026-03-15",
+    "date_precision": "day",
+    "sort_order": 0,
+    "note": "",
+    "tags": [],
+    "is_visited": true,
+    "photos": [],
+    "created_at": "2026-12-06T16:08:22.345Z",
+    "updated_at": "2026-12-06T16:08:22.345Z",
+    "cover_photo_id": null
+  },
+  {
     "adcode": "440300",
     "city_name": "深圳",
     "province_name": "广东省",
