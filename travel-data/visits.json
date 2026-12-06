@@ -232,5 +232,23 @@
     "created_at": "2026-12-06T16:10:01.089Z",
     "updated_at": "2026-12-06T16:10:01.089Z",
     "cover_photo_id": null
+  },
+  {
+    "adcode": "441300",
+    "city_name": "惠州",
+    "province_name": "广东省",
+    "province_adcode": "440000",
+    "lng": 114.4126,
+    "lat": 23.0794,
+    "visit_date": "2026-07-25",
+    "date_precision": "day",
+    "sort_order": 0,
+    "note": "",
+    "tags": [],
+    "is_visited": true,
+    "photos": [],
+    "created_at": "2026-12-06T16:10:51.673Z",
+    "updated_at": "2026-12-06T16:10:51.673Z",
+    "cover_photo_id": null
   }
 ]
