@@ -126,6 +126,24 @@
     "cover_photo_id": null
   },
   {
+    "adcode": "320700",
+    "city_name": "连云港",
+    "province_name": "江苏省",
+    "province_adcode": "320000",
+    "lng": 119.1788,
+    "lat": 34.6,
+    "visit_date": "2026-03-15",
+    "date_precision": "day",
+    "sort_order": 0,
+    "note": "",
+    "tags": [],
+    "is_visited": true,
+    "photos": [],
+    "created_at": "2026-12-06T16:07:45.017Z",
+    "updated_at": "2026-12-06T16:07:45.017Z",
+    "cover_photo_id": null
+  },
+  {
     "adcode": "440300",
     "city_name": "深圳",
     "province_name": "广东省",
