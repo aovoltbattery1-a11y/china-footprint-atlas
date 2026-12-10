@@ -719,6 +719,24 @@
     "cover_photo_id": 179691004170700
   },
   {
+    "adcode": "371100",
+    "city_name": "日照",
+    "province_name": "山东省",
+    "province_adcode": "370000",
+    "lng": 119.4612,
+    "lat": 35.4286,
+    "visit_date": "2025-10-03",
+    "date_precision": "day",
+    "sort_order": 0,
+    "note": "",
+    "tags": [],
+    "is_visited": true,
+    "photos": [],
+    "created_at": "2026-12-10T14:02:35.024Z",
+    "updated_at": "2026-12-10T14:02:35.024Z",
+    "cover_photo_id": null
+  },
+  {
     "adcode": "320700",
     "city_name": "连云港",
     "province_name": "江苏省",
