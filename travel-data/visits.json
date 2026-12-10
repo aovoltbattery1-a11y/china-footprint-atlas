@@ -327,10 +327,24 @@
     "note": "",
     "tags": [],
     "is_visited": true,
-    "photos": [],
+    "photos": [
+      {
+        "id": 179690958793400,
+        "city_adcode": "420100",
+        "file_path": "travel-data/media/large/4d65c7c997bd4626a95cd9022d96c8e8.jpg",
+        "thumb_path": "travel-data/media/thumb/4d65c7c997bd4626a95cd9022d96c8e8.jpg",
+        "caption": "",
+        "tags": [
+          "封面"
+        ],
+        "taken_at": "2025-03-14",
+        "aspect_ratio": 1.4995,
+        "created_at": "2026-12-10T13:33:07.934Z"
+      }
+    ],
     "created_at": "2026-12-06T16:04:36.409Z",
-    "updated_at": "2026-12-06T16:04:36.409Z",
-    "cover_photo_id": null
+    "updated_at": "2026-12-10T13:33:07.934Z",
+    "cover_photo_id": 179690958793400
   },
   {
     "adcode": "610500",
