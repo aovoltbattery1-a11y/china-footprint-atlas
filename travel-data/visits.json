@@ -228,10 +228,24 @@
     "note": "",
     "tags": [],
     "is_visited": true,
-    "photos": [],
+    "photos": [
+      {
+        "id": 179690832278900,
+        "city_adcode": "440400",
+        "file_path": "travel-data/media/large/bc0aa50831134f81bf22f49c72565de4.jpg",
+        "thumb_path": "travel-data/media/thumb/bc0aa50831134f81bf22f49c72565de4.jpg",
+        "caption": "",
+        "tags": [
+          "封面"
+        ],
+        "taken_at": "2026-05-01",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:12:02.789Z"
+      }
+    ],
     "created_at": "2026-12-06T16:10:01.089Z",
-    "updated_at": "2026-12-06T16:10:01.089Z",
-    "cover_photo_id": null
+    "updated_at": "2026-12-10T13:12:02.789Z",
+    "cover_photo_id": 179690832278900
   },
   {
     "adcode": "441300",
