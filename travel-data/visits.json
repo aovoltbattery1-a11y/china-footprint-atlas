@@ -223,10 +223,234 @@
         "taken_at": "2026-05-03",
         "aspect_ratio": 0.6663,
         "created_at": "2026-12-10T13:16:30.048Z"
+      },
+      {
+        "id": 179690871716100,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/afbda2a6af084f5bb6dfbf76a68cf87f.jpg",
+        "thumb_path": "travel-data/media/thumb/afbda2a6af084f5bb6dfbf76a68cf87f.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-03",
+        "aspect_ratio": 0.6663,
+        "created_at": "2026-12-10T13:18:37.161Z"
+      },
+      {
+        "id": 179690871716101,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/cf05d1619c5649a5a1e9b798e06d65db.jpg",
+        "thumb_path": "travel-data/media/thumb/cf05d1619c5649a5a1e9b798e06d65db.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-03",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:18:37.161Z"
+      },
+      {
+        "id": 179690871716102,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/e9b8a800d74b4317b2abb372d8396625.jpg",
+        "thumb_path": "travel-data/media/thumb/e9b8a800d74b4317b2abb372d8396625.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-03",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:18:37.161Z"
+      },
+      {
+        "id": 179690871716103,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/bac0950ff51c47f0930067f733973f6c.jpg",
+        "thumb_path": "travel-data/media/thumb/bac0950ff51c47f0930067f733973f6c.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-03",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:18:37.161Z"
+      },
+      {
+        "id": 179690871716104,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/84d58a52c1344946a3e9a273fd6b8f8b.jpg",
+        "thumb_path": "travel-data/media/thumb/84d58a52c1344946a3e9a273fd6b8f8b.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-03",
+        "aspect_ratio": 1.7778,
+        "created_at": "2026-12-10T13:18:37.161Z"
+      },
+      {
+        "id": 179690871716105,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/e029a28d224b49bd8e12e4f2337bc39c.jpg",
+        "thumb_path": "travel-data/media/thumb/e029a28d224b49bd8e12e4f2337bc39c.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-03",
+        "aspect_ratio": 1.7778,
+        "created_at": "2026-12-10T13:18:37.161Z"
+      },
+      {
+        "id": 179690871716106,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/fa49486e4eab405bb4f54d1765cde0a5.jpg",
+        "thumb_path": "travel-data/media/thumb/fa49486e4eab405bb4f54d1765cde0a5.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-03",
+        "aspect_ratio": 1.3333,
+        "created_at": "2026-12-10T13:18:37.161Z"
+      },
+      {
+        "id": 179690871716107,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/7197e698ea5e4d799b439bf3128503b1.jpg",
+        "thumb_path": "travel-data/media/thumb/7197e698ea5e4d799b439bf3128503b1.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-03",
+        "aspect_ratio": 1.7778,
+        "created_at": "2026-12-10T13:18:37.161Z"
+      },
+      {
+        "id": 179690871716108,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/d4add98d066641c79c758d21d038279e.jpg",
+        "thumb_path": "travel-data/media/thumb/d4add98d066641c79c758d21d038279e.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-03",
+        "aspect_ratio": 1.7778,
+        "created_at": "2026-12-10T13:18:37.161Z"
+      },
+      {
+        "id": 179690871716109,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/76519414aa0e4eacb97256c75f7b46b2.jpg",
+        "thumb_path": "travel-data/media/thumb/76519414aa0e4eacb97256c75f7b46b2.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-02",
+        "aspect_ratio": 1.7778,
+        "created_at": "2026-12-10T13:18:37.161Z"
+      },
+      {
+        "id": 179690871716110,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/3da7dc071f78451a883e22a66b3b9f95.jpg",
+        "thumb_path": "travel-data/media/thumb/3da7dc071f78451a883e22a66b3b9f95.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-02",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:18:37.161Z"
+      },
+      {
+        "id": 179690871716111,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/a20fd27d363d44f8ab63227bfa54f0f8.jpg",
+        "thumb_path": "travel-data/media/thumb/a20fd27d363d44f8ab63227bfa54f0f8.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-02",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:18:37.161Z"
+      },
+      {
+        "id": 179690871716112,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/6fec8115aa284a30bca5e47e9f9e95ae.jpg",
+        "thumb_path": "travel-data/media/thumb/6fec8115aa284a30bca5e47e9f9e95ae.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-02",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:18:37.161Z"
+      },
+      {
+        "id": 179690871716113,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/7e09b9fba5224b95ab0ec9764471f876.jpg",
+        "thumb_path": "travel-data/media/thumb/7e09b9fba5224b95ab0ec9764471f876.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-02",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:18:37.161Z"
+      },
+      {
+        "id": 179690871716114,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/c896860ee3d248fe8e895e14c7645219.jpg",
+        "thumb_path": "travel-data/media/thumb/c896860ee3d248fe8e895e14c7645219.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-02",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:18:37.161Z"
+      },
+      {
+        "id": 179690871716115,
+        "city_adcode": "820000",
+        "file_path": "travel-data/media/large/8d3b183ff24246d287b08f58420197d9.jpg",
+        "thumb_path": "travel-data/media/thumb/8d3b183ff24246d287b08f58420197d9.jpg",
+        "caption": "",
+        "tags": [
+          "夜景",
+          "美食"
+        ],
+        "taken_at": "2026-05-02",
+        "aspect_ratio": 1.3333,
+        "created_at": "2026-12-10T13:18:37.161Z"
       }
     ],
     "created_at": "2026-12-06T16:09:13.128Z",
-    "updated_at": "2026-12-10T13:18:40.541Z",
+    "updated_at": "2026-12-10T13:18:37.161Z",
     "cover_photo_id": 179690859004800
   },
   {
