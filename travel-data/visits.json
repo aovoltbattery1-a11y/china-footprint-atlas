@@ -790,17 +790,6 @@
         "created_at": "2026-12-10T14:04:18.378Z"
       },
       {
-        "id": 179691145837804,
-        "city_adcode": "371100",
-        "file_path": "travel-data/media/large/d26294f953614eecbf7c6803ea094aab.jpg",
-        "thumb_path": "travel-data/media/thumb/d26294f953614eecbf7c6803ea094aab.jpg",
-        "caption": "",
-        "tags": [],
-        "taken_at": "2025-10-05",
-        "aspect_ratio": 0.75,
-        "created_at": "2026-12-10T14:04:18.378Z"
-      },
-      {
         "id": 179691145837805,
         "city_adcode": "371100",
         "file_path": "travel-data/media/large/04c4925c3ace45a9a776e1940cbf34b1.jpg",
@@ -890,7 +879,7 @@
       }
     ],
     "created_at": "2026-12-10T14:02:35.024Z",
-    "updated_at": "2026-12-10T14:04:18.378Z",
+    "updated_at": "2026-12-10T14:04:44.050Z",
     "cover_photo_id": 179691137109800
   },
   {
