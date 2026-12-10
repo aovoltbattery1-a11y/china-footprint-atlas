@@ -965,17 +965,6 @@
         "created_at": "2026-12-10T13:46:04.843Z"
       },
       {
-        "id": 179691036484304,
-        "city_adcode": "320700",
-        "file_path": "travel-data/media/large/262314d3bc2f402f9fbbd86764c39e1b.jpg",
-        "thumb_path": "travel-data/media/thumb/262314d3bc2f402f9fbbd86764c39e1b.jpg",
-        "caption": "",
-        "tags": [],
-        "taken_at": "2026-03-14",
-        "aspect_ratio": 1,
-        "created_at": "2026-12-10T13:46:04.843Z"
-      },
-      {
         "id": 179691036484305,
         "city_adcode": "320700",
         "file_path": "travel-data/media/large/5f65c4acd37a43be9e9c73d381cfb4ab.jpg",
@@ -1164,7 +1153,7 @@
       }
     ],
     "created_at": "2026-12-06T16:07:45.017Z",
-    "updated_at": "2026-12-10T13:46:04.843Z",
+    "updated_at": "2026-12-10T14:06:15.949Z",
     "cover_photo_id": 179691024942700
   },
   {
