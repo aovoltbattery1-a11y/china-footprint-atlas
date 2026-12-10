@@ -25,10 +25,76 @@
         "taken_at": "2023-07-12",
         "aspect_ratio": 0.75,
         "created_at": "2026-12-10T13:24:21.138Z"
+      },
+      {
+        "id": 179690911285100,
+        "city_adcode": "360300",
+        "file_path": "travel-data/media/large/b19c23b230bd462fa8156efa9bf82f03.jpg",
+        "thumb_path": "travel-data/media/thumb/b19c23b230bd462fa8156efa9bf82f03.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2023-07-12",
+        "aspect_ratio": 1.3333,
+        "created_at": "2026-12-10T13:25:12.851Z"
+      },
+      {
+        "id": 179690911285101,
+        "city_adcode": "360300",
+        "file_path": "travel-data/media/large/a4dfe23478ba4e85acc47dc29c4bf9f0.jpg",
+        "thumb_path": "travel-data/media/thumb/a4dfe23478ba4e85acc47dc29c4bf9f0.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2023-07-12",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:25:12.851Z"
+      },
+      {
+        "id": 179690911285102,
+        "city_adcode": "360300",
+        "file_path": "travel-data/media/large/be75072e60e14ee9b0855b8fe3957feb.jpg",
+        "thumb_path": "travel-data/media/thumb/be75072e60e14ee9b0855b8fe3957feb.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2023-07-12",
+        "aspect_ratio": 1.3333,
+        "created_at": "2026-12-10T13:25:12.851Z"
+      },
+      {
+        "id": 179690911285103,
+        "city_adcode": "360300",
+        "file_path": "travel-data/media/large/e51bbf1cb6b84e89b97abb1269c25275.jpg",
+        "thumb_path": "travel-data/media/thumb/e51bbf1cb6b84e89b97abb1269c25275.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2023-07-12",
+        "aspect_ratio": 1.3333,
+        "created_at": "2026-12-10T13:25:12.851Z"
+      },
+      {
+        "id": 179690911285104,
+        "city_adcode": "360300",
+        "file_path": "travel-data/media/large/ba38927c3bac4c5daaee3407cc985698.jpg",
+        "thumb_path": "travel-data/media/thumb/ba38927c3bac4c5daaee3407cc985698.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2023-07-12",
+        "aspect_ratio": 1.3333,
+        "created_at": "2026-12-10T13:25:12.851Z"
+      },
+      {
+        "id": 179690911285105,
+        "city_adcode": "360300",
+        "file_path": "travel-data/media/large/21d8cc2f8ec94ffdae36df7aafbc0fe7.jpg",
+        "thumb_path": "travel-data/media/thumb/21d8cc2f8ec94ffdae36df7aafbc0fe7.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2023-07-13",
+        "aspect_ratio": 1.3333,
+        "created_at": "2026-12-10T13:25:12.851Z"
       }
     ],
     "created_at": "2026-12-06T16:01:50.713Z",
-    "updated_at": "2026-12-10T13:25:15.104Z",
+    "updated_at": "2026-12-10T13:25:12.851Z",
     "cover_photo_id": 179690906113800
   },
   {
