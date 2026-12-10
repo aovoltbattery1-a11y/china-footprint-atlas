@@ -12,10 +12,24 @@
     "note": "",
     "tags": [],
     "is_visited": true,
-    "photos": [],
+    "photos": [
+      {
+        "id": 179690906113800,
+        "city_adcode": "360300",
+        "file_path": "travel-data/media/large/dbcd30d2cf304cff8e272828cde285a6.jpg",
+        "thumb_path": "travel-data/media/thumb/dbcd30d2cf304cff8e272828cde285a6.jpg",
+        "caption": "",
+        "tags": [
+          "封面"
+        ],
+        "taken_at": "2023-07-12",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:24:21.138Z"
+      }
+    ],
     "created_at": "2026-12-06T16:01:50.713Z",
-    "updated_at": "2026-12-06T16:01:50.713Z",
-    "cover_photo_id": null
+    "updated_at": "2026-12-10T13:24:21.138Z",
+    "cover_photo_id": 179690906113800
   },
   {
     "adcode": "430100",
