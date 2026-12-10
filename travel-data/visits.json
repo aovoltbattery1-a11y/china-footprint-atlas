@@ -876,10 +876,21 @@
         "taken_at": "2025-10-07",
         "aspect_ratio": 1.3333,
         "created_at": "2026-12-10T14:04:18.378Z"
+      },
+      {
+        "id": 179691152417500,
+        "city_adcode": "371100",
+        "file_path": "travel-data/media/large/6a5d0f0b174f4d66af1a271e5ab95a61.jpg",
+        "thumb_path": "travel-data/media/thumb/6a5d0f0b174f4d66af1a271e5ab95a61.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2025-10-07",
+        "aspect_ratio": 0.7894,
+        "created_at": "2026-12-10T14:05:24.175Z"
       }
     ],
     "created_at": "2026-12-10T14:02:35.024Z",
-    "updated_at": "2026-12-10T14:05:29.843Z",
+    "updated_at": "2026-12-10T14:05:24.175Z",
     "cover_photo_id": 179691145837808
   },
   {
