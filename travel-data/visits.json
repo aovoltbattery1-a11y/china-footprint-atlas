@@ -1101,10 +1101,99 @@
     "note": "",
     "tags": [],
     "is_visited": true,
-    "photos": [],
+    "photos": [
+      {
+        "id": 179691094837500,
+        "city_adcode": "440300",
+        "file_path": "travel-data/media/large/94a29810a9e344cda1a6a6b5f432a172.jpg",
+        "thumb_path": "travel-data/media/thumb/94a29810a9e344cda1a6a6b5f432a172.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2026-05-01",
+        "aspect_ratio": 1.3333,
+        "created_at": "2026-12-10T13:55:48.375Z"
+      },
+      {
+        "id": 179691094837501,
+        "city_adcode": "440300",
+        "file_path": "travel-data/media/large/373fba7cd238452cbaf7a9042146f637.jpg",
+        "thumb_path": "travel-data/media/thumb/373fba7cd238452cbaf7a9042146f637.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2026-05-01",
+        "aspect_ratio": 1.7778,
+        "created_at": "2026-12-10T13:55:48.375Z"
+      },
+      {
+        "id": 179691094837502,
+        "city_adcode": "440300",
+        "file_path": "travel-data/media/large/1e99856cebf94a518fe6b3e3ea55b8af.jpg",
+        "thumb_path": "travel-data/media/thumb/1e99856cebf94a518fe6b3e3ea55b8af.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2026-05-01",
+        "aspect_ratio": 1.3333,
+        "created_at": "2026-12-10T13:55:48.375Z"
+      },
+      {
+        "id": 179691094837503,
+        "city_adcode": "440300",
+        "file_path": "travel-data/media/large/0aacfabb77f34ffe97483f33dae5b24a.jpg",
+        "thumb_path": "travel-data/media/thumb/0aacfabb77f34ffe97483f33dae5b24a.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2026-05-04",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:55:48.375Z"
+      },
+      {
+        "id": 179691094837504,
+        "city_adcode": "440300",
+        "file_path": "travel-data/media/large/8df0849b43484e30a19d5ecd81404a16.jpg",
+        "thumb_path": "travel-data/media/thumb/8df0849b43484e30a19d5ecd81404a16.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2026-05-04",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:55:48.375Z"
+      },
+      {
+        "id": 179691094837505,
+        "city_adcode": "440300",
+        "file_path": "travel-data/media/large/e18e0f79e8214854a9288639b085f89d.jpg",
+        "thumb_path": "travel-data/media/thumb/e18e0f79e8214854a9288639b085f89d.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2026-05-04",
+        "aspect_ratio": 0.5625,
+        "created_at": "2026-12-10T13:55:48.375Z"
+      },
+      {
+        "id": 179691094837506,
+        "city_adcode": "440300",
+        "file_path": "travel-data/media/large/74e1e5c1d9ac40e3b518306274cdfebd.jpg",
+        "thumb_path": "travel-data/media/thumb/74e1e5c1d9ac40e3b518306274cdfebd.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2026-05-04",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:55:48.375Z"
+      },
+      {
+        "id": 179691094837507,
+        "city_adcode": "440300",
+        "file_path": "travel-data/media/large/aae02128166d4879893b1cb8def6d6fa.jpg",
+        "thumb_path": "travel-data/media/thumb/aae02128166d4879893b1cb8def6d6fa.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2026-05-04",
+        "aspect_ratio": 1.3333,
+        "created_at": "2026-12-10T13:55:48.375Z"
+      }
+    ],
     "created_at": "2026-12-06T15:57:56.994Z",
-    "updated_at": "2026-12-06T15:57:56.994Z",
-    "cover_photo_id": null
+    "updated_at": "2026-12-10T13:55:48.375Z",
+    "cover_photo_id": 179691094837500
   },
   {
     "adcode": "810000",
