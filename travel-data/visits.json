@@ -731,10 +731,24 @@
     "note": "",
     "tags": [],
     "is_visited": true,
-    "photos": [],
+    "photos": [
+      {
+        "id": 179691137109800,
+        "city_adcode": "371100",
+        "file_path": "travel-data/media/large/436a5dcf08e24d3384970ba59bef96d6.jpg",
+        "thumb_path": "travel-data/media/thumb/436a5dcf08e24d3384970ba59bef96d6.jpg",
+        "caption": "",
+        "tags": [
+          "封面"
+        ],
+        "taken_at": "2025-10-04",
+        "aspect_ratio": 0.5625,
+        "created_at": "2026-12-10T14:02:51.098Z"
+      }
+    ],
     "created_at": "2026-12-10T14:02:35.024Z",
-    "updated_at": "2026-12-10T14:02:35.024Z",
-    "cover_photo_id": null
+    "updated_at": "2026-12-10T14:02:51.098Z",
+    "cover_photo_id": 179691137109800
   },
   {
     "adcode": "320700",
