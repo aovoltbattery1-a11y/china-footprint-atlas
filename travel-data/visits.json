@@ -188,10 +188,98 @@
         "taken_at": "2024-08-12",
         "aspect_ratio": 0.6669,
         "created_at": "2026-12-10T13:29:20.917Z"
+      },
+      {
+        "id": 179690947161500,
+        "city_adcode": "370600",
+        "file_path": "travel-data/media/large/78a4995092b54789b80b32a96a1a561f.jpg",
+        "thumb_path": "travel-data/media/thumb/78a4995092b54789b80b32a96a1a561f.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2024-08-12",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:31:11.615Z"
+      },
+      {
+        "id": 179690947161501,
+        "city_adcode": "370600",
+        "file_path": "travel-data/media/large/66112a7a905e4c7991ac2ff3b8f25fa7.jpg",
+        "thumb_path": "travel-data/media/thumb/66112a7a905e4c7991ac2ff3b8f25fa7.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2024-08-13",
+        "aspect_ratio": 1.3333,
+        "created_at": "2026-12-10T13:31:11.615Z"
+      },
+      {
+        "id": 179690947161502,
+        "city_adcode": "370600",
+        "file_path": "travel-data/media/large/0601ac0d14b64541b88f5659089d7cc2.jpg",
+        "thumb_path": "travel-data/media/thumb/0601ac0d14b64541b88f5659089d7cc2.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2024-08-13",
+        "aspect_ratio": 0.6669,
+        "created_at": "2026-12-10T13:31:11.615Z"
+      },
+      {
+        "id": 179690947161503,
+        "city_adcode": "370600",
+        "file_path": "travel-data/media/large/77621edcf2fe48ce8b241a0757940a2d.jpg",
+        "thumb_path": "travel-data/media/thumb/77621edcf2fe48ce8b241a0757940a2d.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2024-08-13",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:31:11.615Z"
+      },
+      {
+        "id": 179690947161504,
+        "city_adcode": "370600",
+        "file_path": "travel-data/media/large/8a02c044bf18495cbe2593b7430bd4a1.jpg",
+        "thumb_path": "travel-data/media/thumb/8a02c044bf18495cbe2593b7430bd4a1.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2024-08-13",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:31:11.615Z"
+      },
+      {
+        "id": 179690947161505,
+        "city_adcode": "370600",
+        "file_path": "travel-data/media/large/91efd99f1d164016ab44982967928c60.jpg",
+        "thumb_path": "travel-data/media/thumb/91efd99f1d164016ab44982967928c60.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2024-08-14",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:31:11.615Z"
+      },
+      {
+        "id": 179690947161506,
+        "city_adcode": "370600",
+        "file_path": "travel-data/media/large/d7d0100c99584302afeab9efd967a60f.jpg",
+        "thumb_path": "travel-data/media/thumb/d7d0100c99584302afeab9efd967a60f.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2024-08-14",
+        "aspect_ratio": 1.3333,
+        "created_at": "2026-12-10T13:31:11.615Z"
+      },
+      {
+        "id": 179690947161507,
+        "city_adcode": "370600",
+        "file_path": "travel-data/media/large/a49a64e4526248838c1e30a967a80e05.jpg",
+        "thumb_path": "travel-data/media/thumb/a49a64e4526248838c1e30a967a80e05.jpg",
+        "caption": "",
+        "tags": [],
+        "taken_at": "2024-08-15",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:31:11.615Z"
       }
     ],
     "created_at": "2026-12-06T16:00:36.002Z",
-    "updated_at": "2026-12-10T13:29:20.917Z",
+    "updated_at": "2026-12-10T13:31:11.615Z",
     "cover_photo_id": 179690936091700
   },
   {
