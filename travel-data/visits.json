@@ -458,10 +458,24 @@
     "note": "",
     "tags": [],
     "is_visited": true,
-    "photos": [],
+    "photos": [
+      {
+        "id": 179690984797500,
+        "city_adcode": "610500",
+        "file_path": "travel-data/media/large/d6985054da9145c09dbb540600aaf483.jpg",
+        "thumb_path": "travel-data/media/thumb/d6985054da9145c09dbb540600aaf483.jpg",
+        "caption": "",
+        "tags": [
+          "封面"
+        ],
+        "taken_at": "2025-04-19",
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-10T13:37:27.975Z"
+      }
+    ],
     "created_at": "2026-12-06T16:05:23.185Z",
-    "updated_at": "2026-12-06T16:05:23.185Z",
-    "cover_photo_id": null
+    "updated_at": "2026-12-10T13:37:27.975Z",
+    "cover_photo_id": 179690984797500
   },
   {
     "adcode": "610100",
